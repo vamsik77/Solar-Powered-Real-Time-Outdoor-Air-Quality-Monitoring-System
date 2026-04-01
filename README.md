@@ -256,7 +256,7 @@ IoT Environmental Networks
 
 # 🧑‍💻 Author
 
-**Rohan Immidichetty**
+**Varanasi Vamsi Krishna**
 B.Tech IoT — KL University
 
 ---
